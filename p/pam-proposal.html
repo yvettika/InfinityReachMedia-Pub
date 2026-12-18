@@ -162,6 +162,22 @@ blockquote footer{font-family:var(--display);font-style:normal;font-weight:700;f
 
 footer.f{background:var(--lav);border-top:1px solid var(--line);padding-block:26px;font-size:.85rem;color:var(--soft)}
 footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:720px){.checklist{grid-template-columns:1fr}}
+.cgroup{background:#fff;border:1px solid var(--line);border-top:4px solid var(--purple-lt);border-radius:16px;padding:20px 22px}
+.cgroup h3{margin-bottom:6px}
+.citem{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);cursor:pointer}
+.cgroup h3 + .citem{border-top:0}
+.citem input{appearance:none;-webkit-appearance:none;flex:0 0 22px;width:22px;height:22px;margin:2px 0 0;border:2px solid var(--purple-lt);border-radius:6px;background:#fff;display:grid;place-content:center;cursor:pointer}
+.citem input:checked{background:var(--purple);border-color:var(--purple)}
+.citem input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+.citem input:focus-visible{outline:2px solid var(--cta);outline-offset:2px}
+.citem .ct{font-size:.97rem;color:var(--ink)}
+.citem .ct small{display:block;color:var(--soft);font-size:.86rem;margin-top:2px}
+.citem input:checked + .ct{color:var(--soft)}
+.citem input:checked + .ct b{text-decoration:line-through}
+.citem a{color:var(--purple-dk);font-weight:600}
+.cprog{display:inline-block;margin-top:18px;background:var(--pink-lt);color:var(--pink-dk);font-family:var(--display);font-weight:800;font-size:.85rem;padding:8px 14px;border-radius:999px}
 </style>
   <script defer src="/_vercel/insights/script.js"></script>
 </head>
@@ -311,7 +327,7 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
           <ol>
             <li>Look over this proposal.</li>
             <li>Reply yes, or tell me what you'd change.</li>
-            <li>Send me the four things on the right and we start.</li>
+            <li>Send me the four things on the right and do the quick setup below.</li>
           </ol>
         </div>
         <div>
@@ -324,6 +340,38 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
           </ul>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="s gut" id="setup">
+    <div class="wrap">
+      <div class="sh"><span class="n">8</span><h2>Your setup checklist</h2><p>About 15 minutes. Tick each step as you go. Everything stays in your name, you never share your password, and you can remove my access anytime.</p></div>
+      <div class="checklist">
+      <div class="cgroup">
+        <h3>Instagram</h3>
+        <label class="citem"><input type="checkbox" id="c1"><span class="ct"><b>Switch to a Business account</b><small>Settings, then Account type and tools.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c2"><span class="ct"><b>Turn on Allow access to messages</b><small>Settings, then Messages and story replies, then Message controls. This lets the DM automation work.</small></span></label>
+      </div>
+      <div class="cgroup">
+        <h3>Facebook</h3>
+        <label class="citem"><input type="checkbox" id="c3"><span class="ct"><b>Have a Facebook Page for your business</b><small>Not your personal profile. No Page yet? <a href="https://www.facebook.com/pages/create" target="_blank" rel="noopener">Create one here</a>.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c4"><span class="ct"><b>Link your Instagram to your Page</b><small>Open Meta Business Suite, then Settings, then Instagram accounts.</small></span></label>
+      </div>
+      <div class="cgroup">
+        <h3>Give me access</h3>
+        <label class="citem"><input type="checkbox" id="c5"><span class="ct"><b>Log in to Meta Business Suite</b><small><a href="https://business.facebook.com" target="_blank" rel="noopener">business.facebook.com</a> with your Facebook login.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c6"><span class="ct"><b>Go to Settings, then People, then Add people</b><small>Enter my email: yvette@infinityreachmedia.com</small></span></label>
+        <label class="citem"><input type="checkbox" id="c7"><span class="ct"><b>Give me partial access, not full control</b><small>Choose your Facebook Page and Instagram, turn on content, messages and insights, then send the invite.</small></span></label>
+      </div>
+      <div class="cgroup">
+        <h3>ManyChat</h3>
+        <label class="citem"><input type="checkbox" id="c8"><span class="ct"><b>Sign up and connect your Instagram</b><small><a href="https://manychat.com" target="_blank" rel="noopener">manychat.com</a>, using your Facebook login.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c9"><span class="ct"><b>Start the Pro plan</b><small>This is the plan the build uses. It's the ManyChat line in your monthly costs.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c10"><span class="ct"><b>Invite me to your team as an admin</b><small>Settings, then Team, then invite me with the same email.</small></span></label>
+      </div>
+      </div>
+      <span class="cprog" id="cdone" aria-live="polite"></span>
+      <p class="small">Menu names in Instagram and Facebook move around a little. If something looks different, just text me and I'll walk you through it.</p>
       <div class="sig">
         <img src="/images/logo-mark.png" alt="">
         <div><b>Yvette Kahn</b><span>Founder, Infinity Reach Media</span><span>yvette@infinityreachmedia.com · (714) 257-5479</span></div>
@@ -335,5 +383,23 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
 <footer class="f gut">
   <div class="wrap"><span>© 2026 Infinity Reach Media · Orange County, CA</span><span>Prepared privately for Pam Perumal</span></div>
 </footer>
+<script>
+(function(){
+  var K='pam-setup-v1', s={};
+  try{ s=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ s={}; }
+  var boxes=document.querySelectorAll('#setup input[type=checkbox]'), out=document.getElementById('cdone');
+  function upd(){
+    var n=0; for(var i=0;i<boxes.length;i++){ if(boxes[i].checked) n++; }
+    out.textContent = n===boxes.length ? "All done! Text me and I'll take it from here." : n+' of '+boxes.length+' done';
+  }
+  for(var i=0;i<boxes.length;i++){
+    (function(b){
+      b.checked=!!s[b.id];
+      b.addEventListener('change',function(){ s[b.id]=b.checked; try{ localStorage.setItem(K,JSON.stringify(s)); }catch(e){} upd(); });
+    })(boxes[i]);
+  }
+  upd();
+})();
+</script>
 </body>
 </html>
