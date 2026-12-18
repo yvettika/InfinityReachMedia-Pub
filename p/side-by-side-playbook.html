@@ -184,6 +184,9 @@ table.t{width:100%;border-collapse:collapse;min-width:560px}
 .invest .label{width:100%;color:var(--purple-dk)}
 .invest .price{font-family:var(--serif);font-weight:800;font-size:2.4rem;line-height:1;color:var(--ink)}
 .invest span{color:var(--muted);font-size:.93rem}
+.invest .was{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.invest .was s{font-family:var(--serif);font-weight:700;font-size:1.5rem;color:var(--soft);text-decoration-color:var(--cta);text-decoration-thickness:2px}
+.invest .save{width:100%;font-family:var(--display);font-weight:800;font-size:.74rem;letter-spacing:.1em;text-transform:uppercase;color:var(--pink-dk)}
 .sig{display:flex;align-items:center;gap:16px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
 .sig img{width:48px;height:48px}
 .sig b{display:block;font-family:var(--serif);font-size:1.2rem}
@@ -493,8 +496,9 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
           <div class="valuebox"><b>One client covers it.</b> A client who walks with you weekly for three months is about 12 sessions, or $2,400 at $200 a session. That's more than your website costs, from a single client.</div>
           <div class="invest">
             <span class="label">Your investment</span>
-            <b class="price num">$1,500</b>
+            <div class="was"><s class="num" aria-label="Normally $3,500">$3,500</s><b class="price num">$1,500</b></div>
             <span>One time, everything in Step 4 built for you</span>
+            <span class="save">Normally $3,500 · you save $2,000</span>
           </div>
           <div class="why">
             <p><b>Why start in December?</b> Your site gets built while you handle the legal setup, instead of after. You walk into 2027 with your website already in progress and your spot on my January calendar locked in.</p>
