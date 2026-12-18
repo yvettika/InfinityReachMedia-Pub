@@ -178,6 +178,12 @@ table.t{width:100%;border-collapse:collapse;min-width:560px}
 .why p{color:var(--muted);font-size:.95rem}
 .why b{color:var(--ink)}
 .next .checks .check{padding:12px 14px}
+.valuebox{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px;color:var(--muted);font-size:.95rem}
+.valuebox b{color:var(--ink)}
+.invest{margin-top:22px;background:#fff;border:2px solid var(--cta);border-radius:18px;padding:18px 20px;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:6px 16px;box-shadow:0 14px 34px rgba(209,13,110,.10)}
+.invest .label{width:100%;color:var(--purple-dk)}
+.invest .price{font-family:var(--serif);font-weight:800;font-size:2.4rem;line-height:1;color:var(--ink)}
+.invest span{color:var(--muted);font-size:.93rem}
 .sig{display:flex;align-items:center;gap:16px;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
 .sig img{width:48px;height:48px}
 .sig b{display:block;font-family:var(--serif);font-size:1.2rem}
@@ -201,7 +207,7 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
   <div class="wrap">
     <a class="logo" href="https://infinityreachmedia.com" target="_blank" rel="noopener"><img src="/images/logo-mark.png" alt="">Infinity <em>Reach</em> Media</a>
     <nav aria-label="Sections">
-      <a href="#roadmap">Roadmap</a><a href="#step1">Steps</a><a href="#budget">Budget</a><a href="#math">Full practice</a><a class="go" href="#reserve">Reserve your website</a>
+      <a href="#roadmap">Roadmap</a><a href="#step1">Steps</a><a href="#budget">Budget</a><a href="#math">Full practice</a><a class="go" href="#reserve">Your website</a>
     </nav>
   </div>
 </header>
@@ -212,17 +218,22 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
       <p class="label">Launch playbook · prepared for Kathy Summers</p>
       <h1>Side by Side OC Therapy, <i>ready for 2027.</i></h1>
       <p class="lede">Your step by step guide to launching a walk and talk therapy practice in Orange County and filling your calendar. Work through it in order and tick off each box as you go. Your progress saves right on this page.</p>
-      <div class="meta"><span>Prepared by <b>Yvette Kahn</b></span><span>Date <b>December 18, 2026</b></span><span>Reserve your website by <b>December 31, 2026</b></span></div>
+      <div class="meta"><span>Prepared by <b>Yvette Kahn</b></span><span>Date <b>December 18, 2026</b></span><span>For <b>Side by Side OC Therapy</b></span></div>
       <div class="ctas">
-        <a class="btn btn-cta" href="#reserve">Reserve your website</a>
-        <a class="btn btn-ghost" href="#step1">Start with Step 1</a>
+        <a class="btn btn-cta" href="#step1">Start with Step 1</a>
+        <a class="btn btn-ghost" href="#roadmap">See your roadmap</a>
       </div>
 
       <div class="duo">
         <div class="card hot">
-          <div class="row"><span class="label">Do this in December</span><span class="val num">$1,500</span></div>
-          <h3>Reserve your website now, launch ready in 2027</h3>
-          <p>Pay for your website by December 31 and your build kicks off the first week of January. Your site comes together while you handle the legal setup, so you're not waiting on it when you're ready for clients.</p>
+          <span class="label">By spring 2027</span>
+          <h3>What you'll have when you finish this playbook</h3>
+          <ul>
+            <li>A legal, insured practice under your own name</li>
+            <li>Three to five signature trail routes your clients love</li>
+            <li>A website that brings in and books new clients for you</li>
+            <li>A steady flow of about 10 consult calls a month</li>
+          </ul>
         </div>
         <div class="card">
           <div class="row"><span class="label">Your progress</span><span class="count num" id="count">0 of 0</span></div>
@@ -235,9 +246,9 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
 
   <section class="s gut" id="roadmap">
     <div class="wrap">
-      <div class="sh"><span class="n">0</span><h2>Your roadmap</h2><p>Reserve your website in December, then four months from setup to steady clients.</p></div>
+      <div class="sh"><span class="n">0</span><h2>Your roadmap</h2><p>Get your website started in December, then four months from setup to steady clients.</p></div>
       <div class="months">
-        <div class="month now"><span class="label">December 2026</span><h3>Reserve your website</h3><ul><li>Pay the $1,500 by December 31</li><li>Book your kickoff call</li><li>Start gathering your website info</li></ul></div>
+        <div class="month now"><span class="label">December 2026</span><h3>Get your website started</h3><ul><li>Lock in your January build spot</li><li>Book your kickoff call</li><li>Start gathering your website info</li></ul></div>
         <div class="month"><span class="label">January 2027</span><h3>Make it official</h3><ul><li><a href="#step1">Step 1</a>: legal setup</li><li><a href="#step2">Step 2</a>: money and systems</li><li>Website build begins</li></ul></div>
         <div class="month"><span class="label">February 2027</span><h3>Get ready to be found</h3><ul><li><a href="#step3">Step 3</a>: design your walks</li><li><a href="#step4">Step 4</a>: website goes live, Google and directories</li></ul></div>
         <div class="month"><span class="label">March 2027 onward</span><h3>Fill your calendar</h3><ul><li><a href="#step5">Step 5</a>: bring in clients</li><li>Goal: about 10 consult calls a month</li></ul></div>
@@ -365,26 +376,26 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
     <div class="wrap">
       <div class="sh"><span class="n">4</span><h2>Build your online home</h2><p>People almost always search online before they call a therapist, so you need a website, a Google Business Profile and strong directory listings before you spend anything on ads. This is the step we do together.</p></div>
       <div class="facts">
-        <div class="fact"><b>When</b><span>Reserve in December, build in January, live in February</span></div>
-        <div class="fact"><b>Cost</b><span>$1,500 website, $300 to $1,500 for logo and photos, about $50 to $150 a month for hosting and directories</span></div>
+        <div class="fact"><b>When</b><span>Start in December, build in January, live in February</span></div>
+        <div class="fact"><b>Cost</b><span>Your website investment is at the end of this playbook, plus $300 to $1,500 for logo and photos and about $50 to $150 a month for hosting and directories</span></div>
         <div class="fact"><b>Done when</b><span>Someone can find you on Google, read about walk and talk and book a free consult</span></div>
       </div>
-      <h3 class="sub">Your website, built by Infinity Reach Media</h3>
+      <h3 class="sub">Your website, built with Infinity Reach Media</h3>
       <div class="offer">
-        <div class="head"><h3>Side by Side OC Therapy website</h3><span class="price num">$1,500</span></div>
+        <div class="head"><h3>What your website will do for you</h3></div>
         <ul>
-          <li>Home, About, Walk and Talk Therapy, Who I Help, Fees and Insurance, FAQ and Contact pages</li>
-          <li>A Where We Walk page for each signature route, with the meeting spot and parking tips</li>
-          <li>A "Book a free 15 minute consult" button connected to your practice system's booking</li>
-          <li>A mobile friendly design in your colors, using your real trail photos</li>
-          <li>Basic local search setup so you can show up for "walk and talk therapy" in your cities</li>
-          <li>A simple contact form that only collects contact details, nothing clinical</li>
+          <li><b>Gets you found</b> when people in your cities search for "walk and talk therapy" or a therapist near them</li>
+          <li><b>Explains walk and talk</b> so clients show up excited instead of nervous (Walk and Talk Therapy, Who I Help and FAQ pages)</li>
+          <li><b>Shows your signature routes</b> with the meeting spot and parking tips, so first sessions feel easy</li>
+          <li><b>Books free 15 minute consults for you</b>, day or night, through your practice system</li>
+          <li><b>Builds trust at a glance</b> with your story, credentials, fees and real trail photos, in your colors and made for phones</li>
+          <li><b>Protects client privacy</b> with a simple contact form that never asks for clinical details</li>
         </ul>
-        <div class="foot"><a class="btn btn-cta" href="#reserve">Reserve by December 31</a><span>Paid in December means your build starts the first week of January</span></div>
+        <div class="foot"><a class="btn btn-ghost" href="#reserve">See your website investment</a><span>Starting in December means your build kicks off the first week of January</span></div>
       </div>
       <h3 class="sub">Your checklist</h3>
       <div class="checks">
-        <label class="check"><input type="checkbox" data-k="s4-reserve"><span><strong>Reserve your website by December 31</strong><small>See the last section for how to lock in your spot.</small></span></label>
+        <label class="check"><input type="checkbox" data-k="s4-reserve"><span><strong>Get your website started in December</strong><small>The last section shows how to lock in your January build spot.</small></span></label>
         <label class="check"><input type="checkbox" data-k="s4-name"><span><strong>Lock down your name online</strong><small>Grab the domain (something like sidebysideoctherapy.com) and your Instagram and Facebook handles, and run a quick trademark search.</small></span></label>
         <label class="check"><input type="checkbox" data-k="s4-brand"><span><strong>Get your logo and photos</strong><small>Calm coastal and trail colors, a simple logo, and real photos of you on your routes. Never use client photos.</small></span></label>
         <label class="check"><input type="checkbox" data-k="s4-send"><span><strong>Send me your website info</strong><small>Everything I need is in the checklist at the end of this playbook.</small></span></label>
@@ -422,12 +433,12 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
 
   <section class="s lav gut" id="budget">
     <div class="wrap">
-      <div class="sh"><span class="n">$</span><h2>Your startup budget</h2><p>Plan on roughly $3,000 to $5,500 to get set up, including your $1,500 website, plus about $500 to $1,100 a month to run and market the practice. These are estimates, so get real quotes as you go.</p></div>
+      <div class="sh"><span class="n">$</span><h2>Your startup budget</h2><p>Plan on roughly $3,000 to $5,500 to get set up, including your website, plus about $500 to $1,100 a month to run and market the practice. These are estimates, so get real quotes as you go.</p></div>
       <div class="tablebox">
         <table class="t">
           <thead><tr><th>Item</th><th>Step</th><th class="r">One time</th><th class="r">Monthly</th></tr></thead>
           <tbody>
-            <tr class="hi"><td>Website by Infinity Reach Media (reserve by Dec 31)</td><td>4</td><td class="r num">$1,500</td><td class="r"></td></tr>
+            <tr class="hi"><td>Your website with Infinity Reach Media</td><td>4</td><td class="r">See below</td><td class="r"></td></tr>
             <tr><td>Attorney or CPA consult</td><td>1</td><td class="r num">$500 to $1,500</td><td class="r"></td></tr>
             <tr><td>Entity filing (if Professional Corporation)</td><td>1</td><td class="r num">$100 to $300</td><td class="r"></td></tr>
             <tr><td>Business name filing and newspaper notice</td><td>1</td><td class="r num">$100 to $200</td><td class="r"></td></tr>
@@ -476,17 +487,24 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
     <div class="wrap">
       <div class="next">
         <div>
-          <p class="label">Reserve your website</p>
-          <h2 style="font-size:clamp(1.7rem,3.6vw,2.3rem);margin-top:8px">Lock in your spot before 2027</h2>
-          <span class="deadline">Pay by December 31, 2026</span>
+          <p class="label">Your website</p>
+          <h2 style="font-size:clamp(1.7rem,3.6vw,2.3rem);margin-top:8px">Your website pays for itself</h2>
+          <p style="margin-top:14px;color:var(--muted)">Almost everyone looks a therapist up online before reaching out. Your website is where they decide to book with you, and it works for you every hour of the day, even while you're out on the trail.</p>
+          <div class="valuebox"><b>One client covers it.</b> A client who walks with you weekly for three months is about 12 sessions, or $2,400 at $200 a session. That's more than your website costs, from a single client.</div>
+          <div class="invest">
+            <span class="label">Your investment</span>
+            <b class="price num">$1,500</b>
+            <span>One time, everything in Step 4 built for you</span>
+          </div>
+          <div class="why">
+            <p><b>Why start in December?</b> Your site gets built while you handle the legal setup, instead of after. You walk into 2027 with your website already in progress and your spot on my January calendar locked in.</p>
+          </div>
+          <span class="deadline">Reserve by December 31, 2026</span>
           <ol>
             <li><b>Reply yes</b> or book a quick call with me.</li>
-            <li><b>I send your $1,500 invoice</b> and you pay by December 31.</li>
+            <li><b>I send your invoice</b> and you pay by December 31.</li>
             <li><b>We kick off the first week of January</b> and start building while you work on Steps 1 and 2.</li>
           </ol>
-          <div class="why">
-            <p><b>Why December?</b> Your site gets built while you handle the legal setup, instead of after. You walk into 2027 with your website already in progress and your spot on my January calendar locked in.</p>
-          </div>
           <div class="ctas">
             <a class="btn btn-cta" href="mailto:yvette@infinityreachmedia.com?subject=Reserve%20my%20Side%20by%20Side%20OC%20Therapy%20website">Yes, reserve my website</a>
             <a class="btn btn-ghost" href="https://calendly.com/yvettekahn/30min" target="_blank" rel="noopener">Book a call</a>
