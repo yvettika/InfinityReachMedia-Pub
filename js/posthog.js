@@ -25,7 +25,7 @@
 (function () {
   'use strict';
 
-  var POSTHOG_KEY  = '';                          // ← paste "phc_..." here
+  var POSTHOG_KEY  = 'phc_sPYS5mg5dRm79cEqbW9BWD3txMdQA8NJHXGTXcwhVEZj';
   var POSTHOG_HOST = 'https://us.i.posthog.com';  // or https://eu.i.posthog.com
 
   var gpc = (navigator.globalPrivacyControl === true);
