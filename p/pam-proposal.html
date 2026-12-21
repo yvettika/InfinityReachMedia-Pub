@@ -94,7 +94,7 @@ blockquote footer{font-family:var(--display);font-style:normal;font-weight:700;f
 .goal{margin-top:20px;color:var(--muted);max-width:44em}
 
 /* flow */
-.flow{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;counter-reset:f}
+.flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;counter-reset:f}
 @media (max-width:860px){.flow{grid-template-columns:1fr}}
 .step{position:relative;background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;display:flex;flex-direction:column;gap:6px}
 .step::before{counter-increment:f;content:counter(f);display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--lav-2);color:var(--purple-dk);font-family:var(--display);font-weight:800;font-size:.8rem}
@@ -162,6 +162,22 @@ blockquote footer{font-family:var(--display);font-style:normal;font-weight:700;f
 
 footer.f{background:var(--lav);border-top:1px solid var(--line);padding-block:26px;font-size:.85rem;color:var(--soft)}
 footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:720px){.checklist{grid-template-columns:1fr}}
+.cgroup{background:#fff;border:1px solid var(--line);border-top:4px solid var(--purple-lt);border-radius:16px;padding:20px 22px}
+.cgroup h3{margin-bottom:6px}
+.citem{display:flex;gap:12px;align-items:flex-start;padding:11px 0;border-top:1px solid var(--line);cursor:pointer}
+.cgroup h3 + .citem{border-top:0}
+.citem input{appearance:none;-webkit-appearance:none;flex:0 0 22px;width:22px;height:22px;margin:2px 0 0;border:2px solid var(--purple-lt);border-radius:6px;background:#fff;display:grid;place-content:center;cursor:pointer}
+.citem input:checked{background:var(--purple);border-color:var(--purple)}
+.citem input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:translateY(-1px) rotate(45deg)}
+.citem input:focus-visible{outline:2px solid var(--cta);outline-offset:2px}
+.citem .ct{font-size:.97rem;color:var(--ink)}
+.citem .ct small{display:block;color:var(--soft);font-size:.86rem;margin-top:2px}
+.citem input:checked + .ct{color:var(--soft)}
+.citem input:checked + .ct b{text-decoration:line-through}
+.citem a{color:var(--purple-dk);font-weight:600}
+.cprog{display:inline-block;margin-top:18px;background:var(--pink-lt);color:var(--pink-dk);font-family:var(--display);font-weight:800;font-size:.85rem;padding:8px 14px;border-radius:999px}
 </style>
   <script defer src="/_vercel/insights/script.js"></script>
   <script defer src="/js/posthog.js"></script>
@@ -172,7 +188,7 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
   <div class="wrap">
     <a class="logo" href="https://infinityreachmedia.com" target="_blank" rel="noopener"><img src="/images/logo-mark.png" alt="">Infinity <em>Reach</em> Media</a>
     <nav aria-label="Sections">
-      <a href="#build">The build</a><a href="#pam">Your side</a><a href="#timeline">Timeline</a><a href="#terms">Terms</a><a href="#next">Next steps</a>
+      <a href="#build">The build</a><a href="#costs">Tool costs</a><a href="#pam">Your side</a><a href="#terms">Terms</a><a href="#next">Next steps</a>
     </nav>
   </div>
 </header>
@@ -181,107 +197,176 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
   <section class="hero gut">
     <div class="wrap">
       <p class="label">Partnership proposal · prepared for Pam Perumal</p>
-      <h1>Your 4 Day Challenge, <i>filling itself.</i></h1>
-      <p class="lede">A simple trade. I build your challenge page and one AI employee that turns new subscribers into sign ups. You coach me through part of your program. Same value on both sides, no cash changing hands.</p>
+      <h1>The right people, <i>straight into your DMs.</i></h1>
+      <p class="lede">A simple trade. I build a done for you system that grows your audience with content and turns comments into conversations and challenge sign ups, all in DMs. You take me through your Mindset Coaching program. Same value on both sides, no cash changing hands.</p>
       <div class="meta"><span>Prepared by <b>Yvette Kahn</b></span><span>Date <b>December 18, 2026</b></span><span>Valid until <b>December 30, 2026</b></span></div>
       <div class="ctas">
-        <a class="btn btn-cta" href="/p/pam-challenge" target="_blank" rel="noopener">See your landing page preview</a>
+        <a class="btn btn-cta" href="/p/pam-challenge" target="_blank" rel="noopener">See your challenge page</a>
         <a class="btn btn-ghost" href="#next">Jump to next steps</a>
       </div>
 
       <div class="trade" aria-label="The trade">
         <div class="side">
-          <div class="who"><span class="label">Infinity Reach builds</span><span class="val num">$4,000</span></div>
+          <div class="who"><span class="label">Infinity Reach builds</span><span class="val num">$5,000</span></div>
           <ul>
-            <li>Challenge website with its own AI agent</li>
-            <li>One AI employee for welcomes, sign ups and reminders</li>
-            <li>Setup and one round of tweaks</li>
+            <li>Comment to DM automation and an AI DM agent</li>
+            <li>Reel Room: weekly reel scripts in your voice, scheduled for you</li>
+            <li>Your challenge page, updated, plus setup</li>
           </ul>
         </div>
         <div class="eq" aria-hidden="true">=</div>
         <div class="side you">
-          <div class="who"><span class="label">Pam provides</span><span class="val num">$4,000</span></div>
+          <div class="who"><span class="label">Pam provides</span><span class="val num">$5,000</span></div>
           <ul>
-            <li>$4,000 worth of your coaching program</li>
-            <li>About half of your full program</li>
-            <li>We pick the sessions together</li>
+            <li>Mindset Coaching: 3 months, 12 sessions</li>
+            <li>One on one</li>
+            <li>Option to go deeper after session 4</li>
           </ul>
         </div>
       </div>
-      <p class="tradenote">Ready in 3 weeks · you own everything that's built</p>
+      <p class="tradenote">Organic only, no ads · no email marketing · you own everything that's built</p>
+    </div>
+  </section>
+
+  <section class="s gut">
+    <div class="wrap">
+      <div class="sh"><span class="n">1</span><h2>What you told me you need</h2></div>
+      <div class="terms">
+        <div class="term"><h3>Grow the right audience</h3><p>Not millions. 5,000 to 30,000 of your exact people in the US, without filming content every day.</p></div>
+        <div class="term"><h3>More leads, in DMs</h3><p>Every client so far came through DMs, so leads stay in chat. No email marketing.</p></div>
+        <div class="term"><h3>Done for you</h3><p>You don't have time for the learning curve. You want it built and working, not another course.</p></div>
+        <div class="term"><h3>No surprise costs</h3><p>Every tool and monthly cost listed up front. Organic first, ads only after three steady $10K months.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="s lav gut">
+    <div class="wrap">
+      <div class="sh"><span class="n">2</span><h2>How it works</h2><p>Content brings the right people in. Your DMs do the rest.</p></div>
+      <div class="flow">
+        <div class="step"><h3>Your reels go out every week</h3><p>You get a fresh batch of scripts in your voice. Approve them, add your clips, and they post on schedule.</p></div>
+        <div class="step"><h3>Someone comments</h3><p>A viewer comments your keyword, like BREAKTHROUGH, and gets a DM from you right away.</p></div>
+        <div class="step"><h3>The DM agent chats</h3><p>It talks with them in your voice, answers questions and invites them to your weekly challenge.</p></div>
+        <div class="step win"><h3>They book with you</h3><p>On Day 4 of the challenge they get your booking link. You take it from there.</p></div>
+      </div>
     </div>
   </section>
 
   <section class="s gut" id="build">
     <div class="wrap">
-      <div class="sh"><span class="n">1</span><h2>What I'll build for you</h2><p>Two pieces that work together, so every new subscriber hears from you fast and ends up in your challenge.</p></div>
+      <div class="sh"><span class="n">3</span><h2>What I'll build for you</h2><p>Everything is yours. I don't host it or charge a monthly fee for it.</p></div>
       <div class="build">
-        <div class="item"><h3>Challenge website with a built in AI agent <span class="tag">Preview ready</span></h3><p>A one page site for your challenge in your branding, made for phones. The agent answers questions and saves seats right in the chat. <a href="/p/pam-challenge" target="_blank" rel="noopener">See the preview</a></p><span class="price num">$2,500</span></div>
-        <div class="item"><h3>AI employee: welcome, sign up and reminders</h3><p>Greets every new subscriber within minutes in your voice and invites them to the challenge. Once they sign up, it sends the Day 1 to Day 4 links, reminders and replays, then shares your booking link on Day 4.</p><span class="price num">$1,500</span></div>
-        <div class="item"><h3>Setup and tweaks</h3><p>Connected to your email tool and booking link, tested with a pretend sign up, plus one round of tweaks after your first challenge.</p><span class="price num">Included</span></div>
-        <div class="total"><b>Total value</b><span class="num">$4,000</span></div>
+                <div class="item"><h3>Comment to DM automation and AI DM agent</h3><p>When someone comments your keyword, they get a DM right away. The agent keeps the conversation going in your voice, invites them to your weekly 4 Day Breakthrough Challenge and sends reminders in DMs.</p><span class="price num">$2,500</span></div>
+        <div class="item"><h3>Reel Room</h3><p>Keeps you posting consistently. Every week it writes a batch of reel scripts and captions in your voice, each ending with your DM keyword. You approve them, add a clip you film or make in Higgsfield, and they post to Instagram and Facebook on schedule from GoHighLevel.</p><span class="price num">$1,500</span></div>
+        <div class="item"><h3>Challenge page updates <span class="tag">Already built</span></h3><p>Your page with your changes, set up for a weekly challenge at a fixed time. <a href="/p/pam-challenge" target="_blank" rel="noopener">See the page</a></p><span class="price num">$500</span></div>
+        <div class="item"><h3>Setup and handoff</h3><p>Connected to your Instagram, Facebook and GoHighLevel, tested end to end, a short walkthrough video, and one round of tweaks once it's running.</p><span class="price num">$500</span></div>
+        <div class="total"><b>Total value</b><span class="num">$5,000</span></div>
       </div>
-      <p class="small">Not included: CRM dashboards, Instagram DM automation or ongoing management. Happy to quote any of those later if you want them.</p>
+      <p class="small">Not included: paid ads, email marketing, DMs on LinkedIn, Facebook or TikTok, or ongoing management. Happy to add any of these later.</p>
     </div>
   </section>
 
-  <section class="s lav gut" id="pam">
+  <section class="s lav gut" id="costs">
     <div class="wrap">
-      <div class="sh"><span class="n">2</span><h2>What you provide</h2><p>$4,000 of your coaching program, about half of the full program. We'll choose which sessions on our call.</p></div>
+      <div class="sh"><span class="n">4</span><h2>Your monthly tool costs</h2><p>You pay these directly in your name. No other subscriptions needed.</p></div>
       <div class="tablebox">
         <table class="ptable">
-          <tr><th>Which sessions</th><td><span class="pill">To confirm</span></td></tr>
-          <tr><th>Format</th><td><span class="pill">To confirm</span> 1:1 or group, session length</td></tr>
-          <tr><th>Total value</th><td class="num">$4,000</td></tr>
+          <tr><th>GoHighLevel (DMs, reel scheduling, contacts and reminders, one login)</th><td class="num">$97 a month<br><b>First month free</b></td></tr>
+          <tr><th>AI usage, pay as you go (DM agent and reel scripts)</th><td class="num">About $10 to $30 a month</td></tr>
+          <tr><th>Higgsfield Plus (AI video for reels, billed yearly)</th><td class="num">About $25 a month</td></tr>
+          <tr><th>Estimated total</th><td class="num">About $135 to $155 a month</td></tr>
+        </table>
+      </div>
+      <p class="small"><b>Your first month of GoHighLevel is on me.</b> I'm getting you a free 30 day trial through my link, so GoHighLevel costs you nothing the first month. That makes month one about $35 to $55 total.</p>
+      <p class="small">No $20 AI subscription needed. The AI is pay as you go with a hard cap: you load credits ahead of time with auto reload off, so it can never charge more than you choose. I'll confirm the exact numbers before we start, so nothing surprises you.</p>
+    </div>
+  </section>
+
+  <section class="s gut" id="pam">
+    <div class="wrap">
+      <div class="sh"><span class="n">5</span><h2>What you provide</h2><p>Your Mindset Coaching program, one on one.</p></div>
+      <div class="tablebox">
+        <table class="ptable">
+          <tr><th>Program</th><td>Mindset Coaching</td></tr>
+          <tr><th>Format</th><td>12 one on one sessions over 3 months</td></tr>
+          <tr><th>Going deeper</th><td>By session 4, we decide together whether to move into your full Breakthrough and Identity program. If we do, we'll balance the difference with more build work or cash, whichever works for both of us.</td></tr>
+          <tr><th>Total value</th><td class="num">$5,000</td></tr>
         </table>
       </div>
     </div>
   </section>
 
-  <section class="s gut" id="timeline">
+  <section class="s lav gut" id="timeline">
     <div class="wrap">
-      <div class="sh"><span class="n">3</span><h2>Timeline</h2><p>Three weeks from kickoff to ready. Your sessions with me start the same week.</p></div>
+      <div class="sh"><span class="n">6</span><h2>Timeline</h2><p>Leads first, then content. Our sessions start the same week.</p></div>
       <div class="weeks">
-        <div class="week"><span class="label">Week 1</span><h3>Kickoff</h3><p>You share your challenge dates, photos and a few sample messages so the AI sounds like you.</p></div>
-        <div class="week"><span class="label">Week 2</span><h3>Build</h3><p>Your site and AI employee go live for you to review.</p></div>
-        <div class="week"><span class="label">Week 3</span><h3>Ready</h3><p>We run a test sign up, make final tweaks and you're set for your next challenge.</p></div>
+        <div class="week"><span class="label">Weeks 1 to 2</span><h3>DMs and challenge</h3><p>Comment to DM automation, your DM agent and your updated challenge page go live.</p></div>
+        <div class="week"><span class="label">Week 3</span><h3>Reel Room</h3><p>Your first weekly batch of reels is written, approved and scheduled.</p></div>
+        <div class="week"><span class="label">Week 4</span><h3>Handoff</h3><p>Walkthrough video, final tweaks, and it's running on its own.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="s lav gut" id="terms">
+  <section class="s gut" id="terms">
     <div class="wrap">
-      <div class="sh"><span class="n">4</span><h2>Simple terms</h2></div>
+      <div class="sh"><span class="n">7</span><h2>Simple terms</h2></div>
       <div class="terms">
-        <div class="term"><h3>Even value</h3><p>$4,000 of build for $4,000 of coaching. No invoices on either side.</p></div>
-        <div class="term"><h3>Your tools</h3><p>You pay your own monthly tools directly, like your email tool, texting and AI usage. I'll share an estimate first.</p></div>
-        <div class="term"><h3>You own it</h3><p>Your website, accounts and contact list are yours.</p></div>
+        <div class="term"><h3>Even value</h3><p>$5,000 of build for $5,000 of coaching. No invoices on either side.</p></div>
+        <div class="term"><h3>You own it</h3><p>Your accounts, content and contacts are yours. No monthly fee to me.</p></div>
         <div class="term"><h3>Side by side</h3><p>We start the same week. If either of us pauses, the other pauses too and no one owes money.</p></div>
+        <div class="term"><h3>Testimonials both ways</h3><p>I share one about your coaching, and you share one about the build once it's working.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="s gut" id="next">
+  <section class="s lav gut" id="next">
     <div class="wrap">
       <div class="next">
         <div>
           <p class="label">Next steps</p>
           <h2 style="font-size:clamp(1.7rem,3.6vw,2.3rem);margin-top:8px">Three steps to get started</h2>
           <ol>
-            <li>Look over this proposal and your landing page preview.</li>
+            <li>Look over this proposal.</li>
             <li>Reply yes, or tell me what you'd change.</li>
-            <li>We pick your sessions and start the same week.</li>
+            <li>Send me the four things on the right and do the quick setup below.</li>
           </ol>
         </div>
         <div>
-          <p class="label">Quick questions</p>
+          <p class="label">What I'll need from you</p>
           <ul class="qs">
-            <li>When does your next challenge run?</li>
-            <li>Which email tool do you use now?</li>
-            <li>Which part of your program fits the $4,000?</li>
+            <li>The day and time for your weekly challenge</li>
+            <li>The changes you want on your challenge page</li>
+            <li>Your DM keyword, like BREAKTHROUGH</li>
+            <li>A few of your best posts or videos so your reels and DMs sound like you</li>
           </ul>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section class="s gut" id="setup">
+    <div class="wrap">
+      <div class="sh"><span class="n">8</span><h2>Your setup checklist</h2><p>About 15 minutes. Tick each step as you go. Everything stays in your name, you never share your password, and you can remove my access anytime.</p></div>
+      <div class="checklist">
+      <div class="cgroup">
+        <h3>Instagram</h3>
+        <label class="citem"><input type="checkbox" id="c1"><span class="ct"><b>Switch to a Business account</b><small>Settings, then Account type and tools.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c2"><span class="ct"><b>Turn on Allow access to messages</b><small>Settings, then Messages and story replies, then Message controls. This lets the DM automation work.</small></span></label>
+      </div>
+      <div class="cgroup">
+        <h3>Facebook</h3>
+        <label class="citem"><input type="checkbox" id="c3"><span class="ct"><b>Have a Facebook Page for your business</b><small>Not your personal profile. No Page yet? <a href="https://www.facebook.com/pages/create" target="_blank" rel="noopener">Create one here</a>.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c4"><span class="ct"><b>Link your Instagram to your Page</b><small>Open Meta Business Suite, then Settings, then Instagram accounts.</small></span></label>
+      </div>
+      <div class="cgroup">
+        <h3>GoHighLevel</h3>
+        <label class="citem"><input type="checkbox" id="c5"><span class="ct"><b>Sign up for GoHighLevel</b><small><a href="https://www.gohighlevel.com/kickoff-call?fp_ref=infinity-reach-media19" target="_blank" rel="noopener sponsored">Sign up here</a> for your free 30 day trial, so your first month is free. After that it's the $97 a month plan. It's my referral link, and the account is yours, in your name.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c6"><span class="ct"><b>Connect your Facebook Page and Instagram</b><small>Settings, then Integrations. Use your own Facebook login so everything stays in your name.</small></span></label>
+        <label class="citem"><input type="checkbox" id="c7"><span class="ct"><b>Add me as a team member</b><small>Settings, then My Staff, then Add employee. Use yvettika@gmail.com and give me admin access.</small></span></label>
+      </div>
+      </div>
+      <span class="cprog" id="cdone" aria-live="polite"></span>
+      <p class="small">Menu names in Instagram, Facebook and GoHighLevel move around a little. If something looks different, just text me and I'll walk you through it.</p>
       <div class="sig">
         <img src="/images/logo-mark.png" alt="">
         <div><b>Yvette Kahn</b><span>Founder, Infinity Reach Media</span><span>yvette@infinityreachmedia.com · (714) 257-5479</span></div>
@@ -293,5 +378,23 @@ footer.f .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10p
 <footer class="f gut">
   <div class="wrap"><span>© 2026 Infinity Reach Media · Orange County, CA</span><span>Prepared privately for Pam Perumal</span></div>
 </footer>
+<script>
+(function(){
+  var K='pam-setup-v3', s={};
+  try{ s=JSON.parse(localStorage.getItem(K)||'{}')||{}; }catch(e){ s={}; }
+  var boxes=document.querySelectorAll('#setup input[type=checkbox]'), out=document.getElementById('cdone');
+  function upd(){
+    var n=0; for(var i=0;i<boxes.length;i++){ if(boxes[i].checked) n++; }
+    out.textContent = n===boxes.length ? "All done! Text me and I'll take it from here." : n+' of '+boxes.length+' done';
+  }
+  for(var i=0;i<boxes.length;i++){
+    (function(b){
+      b.checked=!!s[b.id];
+      b.addEventListener('change',function(){ s[b.id]=b.checked; try{ localStorage.setItem(K,JSON.stringify(s)); }catch(e){} upd(); });
+    })(boxes[i]);
+  }
+  upd();
+})();
+</script>
 </body>
 </html>
