@@ -73,8 +73,8 @@
   }
 
   /* ---------- Unified event helper ---------- */
-  // One irmTrack() call fans out to GA4, Meta, and the dataLayer (for GTM,
-  // if it is ever added). Meta's standard event names differ from GA4's, so
+  // One irmTrack() call fans out to GA4, Meta, PostHog (js/posthog.js) and
+  // the dataLayer (for GTM, if it is ever added). Meta's standard event names differ from GA4's, so
   // ours are mapped onto both vocabularies.
   var META_EVENT = {
     generate_lead:   'Lead',
@@ -92,6 +92,7 @@
     try { if (typeof window.gtag === 'function') window.gtag('event', event, params); } catch (e) {}
     try { if (typeof window.fbq === 'function') window.fbq('track', META_EVENT[event] || 'CustomEvent', params); } catch (e) {}
     try { window.dataLayer.push(Object.assign({ event: event }, params)); } catch (e) {}
+    try { if (window.posthog && typeof window.posthog.capture === 'function') window.posthog.capture(event, params); } catch (e) {}
   }
   window.irmTrack = track;
 
