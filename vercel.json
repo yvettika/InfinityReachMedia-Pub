@@ -1,0 +1,10 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    { "source": "/pilot", "destination": "/first-10", "permanent": true },
+    { "source": "/blueprint", "destination": "https://follow-up-gap-blueprint.vercel.app", "permanent": false }
+  ],
+  "headers": [
+    { "source": "/members/(.*)", "headers": [ { "key": "X-Robots-Tag", "value": "noindex, nofollow" } ] }
+  ]
+}
