@@ -24,7 +24,7 @@
   'use strict';
 
   var GA4_ID        = '';   // ← paste "G-XXXXXXXXXX" here
-  var META_PIXEL_ID = '';   // ← paste your numeric Pixel ID here
+  var META_PIXEL_ID = '785782505539809';   // Social Media Business Leads Pixel
 
   /* ---------- Global Privacy Control ---------- */
   // navigator.globalPrivacyControl is true when the visitor has GPC enabled
