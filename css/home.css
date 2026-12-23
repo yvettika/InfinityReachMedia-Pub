@@ -528,3 +528,12 @@ body .vh .vh-copy .vh-sub { margin-bottom: 18px; font-size: 1.05rem; }
 @media (max-width: 380px) {
   .est-fields, .hw, .why-list { grid-template-columns: 1fr !important; }
 }
+.ind .ind-ic { display: grid; place-items: center; }
+@media (max-width: 720px) {
+  .tool span { display: none; }
+  .tool { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+  .tool em { margin: 0; white-space: nowrap; }
+  .pk ul { display: grid; grid-template-columns: 1fr 1fr; gap: 2px 10px; }
+  .pk li { font-size: .86rem; }
+  .sc-screen { min-height: 300px; }
+}
