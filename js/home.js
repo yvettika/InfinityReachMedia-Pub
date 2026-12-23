@@ -111,7 +111,7 @@
         b.textContent = on ? 'Added to my team \u2713' : 'Add to my team';
       });
       if (!teamText) return;
-      if (!picked.length) { teamText.innerHTML = 'Pick the roles you need and we\'ll scope that team with you on a free call.'; return; }
+      if (!picked.length) { teamText.innerHTML = 'Pick your roles. We\'ll scope the team with you.'; return; }
       var names = picked.map(function (r) { var t = $('.wf-tab[data-role="' + r + '"] b', root); return t ? t.textContent : r; });
       teamText.innerHTML = '<b>Your AI team (' + picked.length + '):</b> ' + names.join(', ') + '.';
     }
