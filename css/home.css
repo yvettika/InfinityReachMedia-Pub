@@ -428,3 +428,103 @@ body .vh .vh-copy .vh-sub { margin-bottom: 18px; font-size: 1.05rem; }
   body .vh:not([data-view="chat"]) .vh-copy { top: 0; padding-top: 52px; }
   body .vh[data-view="chat"] .vh-copy { padding-top: 52px; }
 }
+
+/* ---------- Lighter copy + phone layout (Dec 23 pass) ---------- */
+.wf-does { list-style: none; margin: 16px 0 20px; padding: 0; display: grid; gap: 7px; }
+.wf-does li { position: relative; padding-left: 22px; color: var(--color-muted); font-size: .95rem; line-height: 1.45; }
+.wf-does li::before { content: ""; position: absolute; left: 2px; top: .5em; width: 9px; height: 9px; border-radius: 3px; background: linear-gradient(135deg, #8B45D6, #D10D6E); }
+.ind { align-items: center; padding: 12px 14px; }
+.ind b { margin: 0; }
+.ind-grid { grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 10px; }
+.trust-item span:not(.trust-ic) { font-size: .86rem; }
+
+@media (max-width: 720px) {
+  /* Hero: headline, promise, one line, buttons, then Jessica */
+  body .vh .vh-copy h1 { order: 1; }
+  body .vh .vh-copy .vh-promise { order: 2; margin-bottom: 10px; }
+  body .vh .vh-copy .vh-sub { order: 3; font-size: 1rem; margin-bottom: 18px; }
+  body .vh .vh-copy .vh-actions { order: 4; margin-bottom: 18px; }
+  body .vh .vh-live { order: 5; }
+  body .vh .vh-copy .vh-micro { order: 6; margin: 14px 0 0; }
+  body .vh-actions .btn { padding-left: 14px; padding-right: 14px; font-size: .92rem; }
+  body .jphone-in { height: 500px; }
+
+  /* Sections: tighter rhythm, smaller heads */
+  .hs { padding: 48px 0; }
+  .hs-tight { padding: 36px 0; }
+  .hs-head { margin-bottom: 26px; }
+  .hs-head h2 { font-size: clamp(1.6rem, 6.6vw, 2rem); margin-bottom: 10px; }
+  .hs-head p { font-size: 1rem; line-height: 1.55; }
+
+  /* Trust: 2 by 2, labels only */
+  .trust-grid { grid-template-columns: 1fr 1fr !important; gap: 10px !important; }
+  .trust-item { padding: 12px; gap: 8px; }
+  .trust-item b { font-size: .9rem; line-height: 1.25; }
+  .trust-item span:not(.trust-ic) { display: none; }
+
+  /* Estimator: two inputs a row, compact result */
+  .est-fields { grid-template-columns: 1fr 1fr !important; gap: 12px 10px; }
+  .est-fields label { font-size: .82rem; }
+  .est-hint { display: none; }
+  .est-in, .est-out { padding: 20px 16px; }
+  .est-big { font-size: 2.3rem; }
+  .tools { gap: 10px; }
+  .tool { padding: 14px 16px; }
+
+  /* Workforce: small chips, short panel */
+  .wf-list { grid-auto-columns: max-content; gap: 8px; }
+  .wf-tab { padding: 8px 12px 8px 8px; }
+  .wf-tab small { display: none; }
+  .wf-tab .wf-av { width: 30px; height: 30px; }
+  .wf-panel { padding: 20px 16px; }
+  .wf-top p { font-size: .95rem; }
+  .wf-actions { gap: 10px; }
+  .wf-team { flex-direction: column; text-align: center; gap: 12px; padding: 18px; }
+
+  /* Scenarios: chips scroll in one row */
+  .sc-pick { flex-wrap: nowrap; overflow-x: auto; justify-content: flex-start; padding-bottom: 6px; }
+  .sc-chip { flex: none; }
+  .sc-screen { min-height: 340px; }
+  .sc-crm { display: none; }
+
+  /* Attract, convert, retain: compact cards */
+  .acr { gap: 12px; }
+  .acr-col { padding: 18px; }
+  .acr-col ul { display: flex; flex-wrap: wrap; gap: 6px; }
+  .acr-col li { margin: 0; }
+  .acr-arrow { display: none; }
+
+  /* Industries: two compact columns */
+  .ind-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .ind { padding: 10px; gap: 8px; }
+  .ind-ic { width: 30px; height: 30px; border-radius: 9px; }
+  .ind-ic svg { width: 16px; height: 16px; }
+  .ind b { font-size: .84rem; }
+  .ind-groups { gap: 18px; }
+
+  /* Dashboard: four numbers on a phone */
+  .dash-kpis .kpi:nth-child(n+5) { display: none; }
+  .dash-body .dash-card:nth-child(2) { display: none; }
+
+  /* Packages, how we work, why us */
+  .pk { padding: 22px 18px; }
+  .pk ul { margin-bottom: 16px; }
+  .hw { grid-template-columns: 1fr 1fr !important; gap: 10px; }
+  .hw-step { padding: 16px; }
+  .hw-step h3 { font-size: 1rem; }
+  .hw-step p { font-size: .88rem; }
+  .why-list { grid-template-columns: 1fr 1fr !important; gap: 8px; }
+  .why-item { font-size: .86rem; padding: 10px; }
+  .cmp { display: none; }
+
+  /* Founder, FAQ, final */
+  .founder-mark { display: none; }
+  .fq details summary { font-size: .98rem; }
+  .final { padding: 30px 18px; }
+  .final h2 { font-size: 1.55rem; }
+  .final .acts { flex-direction: column; }
+  .final .acts .btn { width: 100%; }
+}
+@media (max-width: 380px) {
+  .est-fields, .hw, .why-list { grid-template-columns: 1fr !important; }
+}
