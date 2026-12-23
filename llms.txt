@@ -1,6 +1,20 @@
 # Infinity Reach Media
 
-> Infinity Reach Media is Yvette Kahn's company. Orange County, California agency that builds done-for-you AI employees for home service companies (roofing, HVAC, plumbing, construction), coaches, consultants and local businesses across the US. They answer missed calls, reply to new leads within 60 seconds, chase no-shows, and win back past customers. Founded and built by Yvette Kahn, who writes the copy; she and her team build every AI employee in-house. Deliberately capped at twelve clients at a time.
+> Infinity Reach Media (Infinity Reach Media LLC) is an AI workforce and revenue automation company in Orange County, California, founded in 2019 by Yvette Kahn. It builds, implements and manages custom AI employees that answer calls, follow up with leads, book appointments, recover lost revenue and reactivate past customers. Clients include small and medium sized businesses, home service companies (roofing, HVAC, plumbing, construction), coaches, consultants and professional service providers across the US. It also offers marketing services: advertising, SEO, websites, social media and content. Tagline: More Revenue. Less Overhead. A Smarter Workforce.
+
+## Positioning (updated December 2026)
+
+Infinity Reach Media describes itself as an AI workforce and revenue automation company rather than a marketing agency. Its AI employees are organized by role:
+
+- AI Receptionist (Jessica): answers calls 24/7, captures details, books appointments.
+- AI Sales Representative (Jessica): qualifies leads, handles common objections, books calls.
+- AI Appointment Setter (Rosie): reminders and one tap rescheduling.
+- AI Revenue Recovery Specialist (Remy, the Dead List Miner): works existing customer lists. The First 10 is its 30 day entry offer.
+- AI Follow Up Specialist (Axel, Speed to Lead): replies within seconds and follows up.
+- AI Reputation Manager (Max, Review Machine): review requests and reply drafts.
+- AI Marketing Assistant (Piper and Archer): content, campaigns and referral tracking.
+
+Every AI employee is built inside the client's own accounts, approval mode is on from day one, and the AI employees identify themselves as AI.
 
 ## What the company does
 

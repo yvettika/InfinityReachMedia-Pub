@@ -1,0 +1,79 @@
+/* ===================================================================
+   nav-dd.css: dropdown menus for the site navigation (Dec 2026).
+
+   Two nav families exist on the site: the shared header (.nav-links, in
+   css/styles.css) and the standalone page bar (.navlinks, in css/nav.css).
+   Both now carry the same seven items, and the same markup for submenus:
+
+     <li class="dd"><a href="/agentic-flows">AI Workforce</a>
+       <ul class="dd-menu">...</ul></li>
+
+   Desktop: a submenu opens on hover or when keyboard focus enters it, so
+   every top link still goes somewhere real on a single tap.
+   Phones and tablets (the burger menu): submenus are listed underneath
+   their parent, indented, so nothing hides behind a second tap.
+   =================================================================== */
+
+.nav-links .dd, nav .navlinks .dd { position: relative; }
+.nav-links .dd > a::after, nav .navlinks .dd > a::after {
+  content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 7px; vertical-align: 3px;
+  border-right: 1.6px solid currentColor; border-bottom: 1.6px solid currentColor; transform: rotate(45deg); opacity: .7;
+}
+.dd-menu { list-style: none; margin: 0; padding: 0; }
+
+/* Desktop menus */
+@media (min-width: 1121px) {
+  .nav-links { gap: 22px; }
+  .nav-links .dd-menu, nav .navlinks .dd-menu {
+    position: absolute; top: 100%; left: -14px; z-index: 120; min-width: 236px; padding: 8px;
+    background: #fff; border: 1px solid rgba(22, 31, 74, .12); border-radius: 14px;
+    box-shadow: 0 18px 44px rgba(22, 31, 74, .16);
+    opacity: 0; visibility: hidden; transform: translateY(6px); transition: opacity .15s ease, transform .15s ease, visibility .15s;
+  }
+  /* A bridge over the gap between the link and the menu, so the pointer can
+     travel down without the menu closing. */
+  .nav-links .dd::after, nav .navlinks .dd::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 14px; }
+  .nav-links .dd-menu { margin-top: 12px; } nav .navlinks .dd-menu { margin-top: 10px; }
+  .nav-links .dd:hover > .dd-menu, .nav-links .dd:focus-within > .dd-menu,
+  nav .navlinks .dd:hover > .dd-menu, nav .navlinks .dd:focus-within > .dd-menu { opacity: 1; visibility: visible; transform: none; }
+  .nav-links .dd-menu a, nav .navlinks .dd-menu a {
+    display: block; padding: 9px 12px; border-radius: 9px; font-size: .9rem; font-weight: 500; white-space: nowrap; color: #3A4268;
+  }
+  .nav-links .dd-menu a:hover, nav .navlinks .dd-menu a:hover { background: #F6F5FF; color: #161F4A; }
+  .dd-menu .dd-sep { height: 1px; margin: 6px 8px; background: rgba(22, 31, 74, .1); }
+}
+/* Seven items need more room than the old six. The shared header gets a
+   wider bar, and both bars switch to the burger menu at 1120px instead of
+   960px (shared header) and 980px (standalone bar, see css/nav.css). */
+.site-header .container.nav { max-width: 1280px; }
+@media (min-width: 1121px) and (max-width: 1299px) {
+  nav .navlinks { gap: 14px; }
+  .nav-links { gap: 16px; }
+  .nav-links > li > a { font-size: .9rem; }
+}
+@media (max-width: 1120px) {
+  .nav-links, .nav-cta .btn-ghost { display: none; }
+  .nav-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; margin-right: -8px; }
+  .nav-cta .btn-primary { padding: 10px 18px; font-size: 0.8rem; white-space: nowrap; flex-shrink: 0; }
+  .nav-links.open {
+    display: flex; flex-direction: column; align-items: flex-start; position: absolute; top: 72px; left: 0; right: 0;
+    background: var(--color-bg, #fff); border-bottom: 1px solid var(--color-border, rgba(22,31,74,.12)); padding: 20px 24px; gap: 10px;
+    box-shadow: 0 18px 40px rgba(22,31,74,.10);
+  }
+}
+
+/* Burger menus: show submenus as an indented list under the parent. */
+@media (max-width: 1120px) {
+  .nav-links .dd-menu, nav .navlinks .dd-menu { display: block; padding: 2px 0 4px 14px; border-left: 2px solid rgba(139, 69, 214, .25); margin: 4px 0 6px 2px; }
+  .nav-links .dd-menu a, nav .navlinks .dd-menu a { display: block; padding: 7px 4px; font-size: .92rem; color: #3A4268; }
+  .nav-links .dd > a::after, nav .navlinks .dd > a::after { display: none; }
+  .dd-menu .dd-sep { display: none; }
+  /* The opened shared menu can now be taller than a phone screen. */
+  .nav-links.open { max-height: calc(100vh - 72px); overflow-y: auto; gap: 10px !important; }
+  nav .navlinks.open { max-height: calc(100vh - 66px); overflow-y: auto; }
+}
+
+/* The nav button reads "Get My Free AI Assessment" where there is room, and
+   "Free AI Assessment" on narrower screens so the bar keeps one row. */
+@media (max-width: 1299px) { .nav-cta-lead { display: none; } }
+@media (max-width: 400px) { .nav-cta .btn-primary, nav a.nav-cta { font-size: .7rem !important; padding: 10px 11px !important; } }

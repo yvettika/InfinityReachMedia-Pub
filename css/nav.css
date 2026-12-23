@@ -35,9 +35,10 @@ nav .navburger {
 }
 nav .navburger:focus-visible { outline: 3px solid var(--brand-purple-dk, #6B2FC0); outline-offset: 2px; }
 
-/* Below 980px the row can't hold six links plus a CTA, so it collapses
-   behind the burger and stacks under the bar when opened. */
-@media (max-width: 980px) {
+/* Below 1120px the row can't hold the seven links plus the CTA, so it
+   collapses behind the burger and stacks under the bar when opened.
+   (Was 980px for six links; raised with the Dec 2026 menu.) */
+@media (max-width: 1120px) {
   nav .navlinks {
     display: none; flex-direction: column; align-items: flex-start;
     gap: 2px; width: 100%; order: 3; padding: 8px 0 4px; margin: 0;

@@ -111,6 +111,7 @@ footer a{color:var(--gold)}
 }
 </script>
   <script defer src="/_vercel/insights/script.js"></script>
+  <link rel="stylesheet" href="/css/nav-dd.css" />
 </head>
 <body>
 
@@ -119,12 +120,48 @@ footer a{color:var(--gold)}
     <a class="logo" href="/"><img class="mark" src="/images/logo-mark.png" alt="Infinity Reach Media logo"> Infinity <em>Reach</em> Media</a>
     <ul class="navlinks" id="sitemenu">
       <li><a href="/">Home</a></li>
-      <li><a href="/home-services">Home Services</a></li>
-      <li><a href="/services">Services</a></li>
-      <li><a href="/agentic-flows">AI Employees</a></li>
-      <li><a href="/jessica">Meet Jessica</a></li>
-      <li><a href="/coaches">For Coaches</a></li>
-      <li><a href="/contact">Contact</a></li>
+      <li class="dd"><a href="/agentic-flows" class="active">AI Workforce</a>
+        <ul class="dd-menu">
+          <li><a href="/agentic-flows">Meet the AI Workforce</a></li>
+          <li><a href="/jessica">Jessica, AI Sales Rep</a></li>
+          <li><a href="/after-hours-calls">AI Receptionist</a></li>
+          <li><a href="/lead-follow-up">AI Lead Follow Up</a></li>
+          <li><a href="/old-leads">AI Customer Reactivation</a></li>
+          <li><a href="/first-10">The First 10</a></li>
+        </ul>
+      </li>
+      <li class="dd"><a href="/services">Solutions</a>
+        <ul class="dd-menu">
+          <li><a href="/services">All Services</a></li>
+          <li><a href="/scorecard">Revenue Leak Scorecard</a></li>
+          <li><a href="/calculator">Revenue Leak Calculator</a></li>
+          <li><a href="/missed-calls">Missed Call Calculator</a></li>
+          <li><a href="/guarantees">Our Guarantees</a></li>
+        </ul>
+      </li>
+      <li class="dd"><a href="/#industries">Industries</a>
+        <ul class="dd-menu">
+          <li><a href="/small-business">Small Business</a></li>
+          <li><a href="/home-services">Home Services</a></li>
+          <li><a href="/roofing">Roofing</a></li>
+          <li><a href="/hvac">HVAC</a></li>
+          <li><a href="/plumbing">Plumbing</a></li>
+          <li><a href="/construction">Construction</a></li>
+          <li><a href="/coaches">Coaches and Consultants</a></li>
+          <li><a href="/salon">Salons and Med Spas</a></li>
+          <li><a href="/insurance">Insurance</a></li>
+        </ul>
+      </li>
+      <li><a href="/reviews">Results</a></li>
+      <li class="dd"><a href="/about">About</a>
+        <ul class="dd-menu">
+          <li><a href="/about">About Us</a></li>
+          <li><a href="/yvette-kahn">Yvette Kahn</a></li>
+          <li><a href="/faq">Common Questions</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </li>
+      <li><a href="/live-demo">Live Demo</a></li>
     </ul>
     <button class="navburger" aria-label="Menu" aria-expanded="false" aria-controls="sitemenu">☰</button>
     <a class="bk" href="#start"><span class="nav-cta-lead">Start </span>The First 10 →</a>
@@ -188,6 +225,16 @@ footer a{color:var(--gold)}
       <p style="font-size:1.15rem;margin-bottom:16px"><b>Ten booked appointments in thirty days — or we keep running your campaign free until you get them.</b></p>
       <p style="color:var(--muted);margin-bottom:18px">Not a refund you have to chase. We simply don't stop working. The only way this ends without ten appointments on your calendar is if you tell us to stop.</p>
       <p style="color:var(--muted);font-size:.94rem"><b style="color:var(--ink)">What we need from you for that to hold:</b> a list of at least 300 contacts with valid phone numbers, approval on pending messages within 24 hours, and real availability kept open on your calendar. If we're waiting on you, the clock pauses — we don't run it while you're busy, and we don't hold you to a deadline we can't control.</p>
+    </div>
+    <!-- Two offers, one AI employee (Dec 2026). The First 10 is the 30 day
+         sprint on this page; the ongoing Dead List Miner carries the separate
+         90 day guarantee in Terms section 4.3. Wording mirrors the FAQ below. -->
+    <div class="card" style="margin-top:18px;background:#fff">
+      <h3 style="font-family:'Montserrat',sans-serif;font-size:.95rem;letter-spacing:.05em;text-transform:uppercase;color:var(--gold);margin-bottom:14px">The First 10 and the Dead List Miner are two different offers</h3>
+      <div class="two">
+        <div><p style="margin-bottom:6px"><b>The First 10</b></p><p style="color:var(--muted);font-size:.95rem">A one time, 30 day sprint on your existing list. Ten booked appointments in 30 days, or we keep running your campaign until you get them. The promise is the one on this page.</p></div>
+        <div><p style="margin-bottom:6px"><b>Dead List Miner, ongoing</b></p><p style="color:var(--muted);font-size:.95rem">The same AI employee, kept running month after month. Its written guarantee is ten booked appointments in the first 90 days, in <a href="/terms#guarantees" style="color:var(--gold);font-weight:700">section 4.3 of our Terms</a>.</p></div>
+      </div>
     </div>
   </div>
 </section>
