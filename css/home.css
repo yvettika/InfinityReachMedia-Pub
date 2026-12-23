@@ -152,7 +152,7 @@
 .wf-av { flex: none; width: 40px; height: 40px; border-radius: 12px; display: grid; place-items: center; color: #fff;
   background: linear-gradient(135deg, #2349B8, #8B45D6); }
 .wf-av svg { width: 22px; height: 22px; }
-.wf-av.pk { background: linear-gradient(135deg, #8B45D6, #D10D6E); }
+.wf-av.wf-hot { background: linear-gradient(135deg, #8B45D6, #D10D6E); }
 .wf-panel { padding: 30px; min-height: 100%; }
 .wf-panel[hidden] { display: none; }
 .wf-top { display: flex; gap: 18px; align-items: flex-start; margin-bottom: 18px; }
