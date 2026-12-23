@@ -77,3 +77,14 @@
    "Free AI Assessment" on narrower screens so the bar keeps one row. */
 @media (max-width: 1299px) { .nav-cta-lead { display: none; } }
 @media (max-width: 400px) { .nav-cta .btn-primary, nav a.nav-cta { font-size: .7rem !important; padding: 10px 11px !important; } }
+
+/* Standalone bars (css/nav.css) sit in page wrappers as narrow as 960px,
+   which pushed the longer button onto a second row. On desktop let the bar
+   use up to 1240px, keep it on one row, and use the short button label
+   until there is room for the full one. */
+@media (min-width: 1121px) {
+  body nav > .wrap, body nav .nav-in, body nav .navwrap { max-width: 1240px; flex-wrap: nowrap; }
+  body nav a.nav-cta { white-space: nowrap; flex-shrink: 0; }
+  body nav .logo { flex-shrink: 0; white-space: nowrap; }
+}
+@media (max-width: 1399px) { nav .nav-cta-lead { display: none; } }
