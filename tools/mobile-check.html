@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta name="robots" content="noindex"><title>Mobile check</title>
+<style>body{font:13px monospace;margin:8px}iframe{border:1px solid #999;margin:4px;vertical-align:top}</style></head><body>
+<pre id="out">running...</pre>
+<div id="frames"></div>
+<script>
+var page=(new URLSearchParams(location.search)).get('p')||'/';
+var widths=[360,375,390,412], res={}, done=0;
+function lbl(e){return e.tagName.toLowerCase()+(e.id?'#'+e.id:'')+(e.className&&typeof e.className=='string'?'.'+e.className.trim().split(/\s+/).slice(0,3).join('.'):'')}
+function check(w,f,tag){var d=f.contentDocument,win=f.contentWindow,out=[];
+ var sw=d.documentElement.scrollWidth;
+ d.querySelectorAll('body *').forEach(function(e){var r=e.getBoundingClientRect();if(r.width&&r.right>w+1){
+   var p=e.parentElement,clipped=false;while(p&&p!==d.body){var cs=win.getComputedStyle(p);if(cs.overflowX!='visible'){var pr=p.getBoundingClientRect();if(pr.right<=w+1){clipped=true;break}}p=p.parentElement}
+   if(!clipped)out.push(lbl(e)+' right='+Math.round(r.right)+' w='+Math.round(r.width));}});
+ return tag+' w='+w+' scrollWidth='+sw+' offenders='+out.length+'\n  '+out.slice(0,12).join('\n  ');}
+widths.forEach(function(w){var f=document.createElement('iframe');f.width=w;f.height=800;f.src=page+(page.indexOf('?')<0?'?':'&')+'mc='+w;
+ f.onload=function(){setTimeout(function(){var t=check(w,f,'closed');var b=f.contentDocument.querySelector('.nav-toggle');if(b){b.click();setTimeout(function(){t+='\n'+check(w,f,'menu');res[w]=t;fin()},400)}else{res[w]=t;fin()}},1500)};
+ document.getElementById('frames').appendChild(f)});
+function fin(){done++;if(done==widths.length)document.getElementById('out').textContent=widths.map(function(w){return res[w]}).join('\n\n')+'\nDONE'}
+</script></body></html>
