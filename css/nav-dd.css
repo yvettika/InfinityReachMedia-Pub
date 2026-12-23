@@ -88,3 +88,21 @@
   body nav .logo { flex-shrink: 0; white-space: nowrap; }
 }
 @media (max-width: 1399px) { nav .nav-cta-lead { display: none; } }
+
+/* Phones 440px and narrower: logo, button and menu all fit on one row.
+   Before this the menu button sat 15 to 35px past the right edge on
+   Android phones (360 to 412px), so the page scrolled sideways. */
+@media (max-width: 440px) {
+  .site-header .container.nav { padding: 0 12px; gap: 6px; }
+  .site-header .brand { font-size: 0.8rem; gap: 5px; min-width: 0; }
+  .site-header .brand .mark { width: 24px; height: 24px; }
+  .site-header .nav-cta { gap: 0; margin-left: auto; }
+  .site-header .nav-cta .btn-primary { font-size: 0.66rem !important; padding: 9px 10px !important; letter-spacing: 0.02em; }
+  .site-header .nav-toggle { min-width: 38px; margin-right: -4px; font-size: 1.45rem; }
+}
+@media (max-width: 359px) {
+  .site-header .container.nav { padding: 0 10px; }
+  .site-header .nav-toggle { margin-right: 0; min-width: 34px; }
+  .site-header .brand { font-size: 0.72rem; }
+  .site-header .nav-cta .btn-primary { font-size: 0.6rem !important; padding: 8px 8px !important; }
+}

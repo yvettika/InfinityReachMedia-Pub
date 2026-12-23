@@ -537,3 +537,20 @@ body .vh .vh-copy .vh-sub { margin-bottom: 18px; font-size: 1.05rem; }
   .pk li { font-size: .86rem; }
   .sc-screen { min-height: 300px; }
 }
+
+/* Phones: keep the hero inside the screen.
+   The two hero buttons were set to stay on one line, and the grid column
+   grew to fit them (449px), so on 360 to 412px phones the promise line,
+   the buttons and Jessica's card ran off the right edge and were cut off. */
+@media (max-width: 720px) {
+  body .vh .vh-grid { grid-template-columns: minmax(0, 1fr); }
+  body .vh .vh-copy > *, body .vh .vh-live { min-width: 0; max-width: 100%; }
+  body .vh h1 { max-width: 100%; overflow-wrap: break-word; }
+  body .vh .vh-live .jcall { max-width: 100%; }
+  body .wf-team, body .wf-team > * { min-width: 0; max-width: 100%; }
+  body .wf-team .btn-primary { white-space: normal; text-align: center; }
+}
+@media (max-width: 480px) {
+  body .vh .vh-copy .vh-actions { flex-direction: column; flex-wrap: nowrap; gap: 10px; }
+  body .vh .vh-copy .vh-actions .btn { width: 100%; white-space: normal; text-align: center; padding: 14px 16px; font-size: .92rem; }
+}
