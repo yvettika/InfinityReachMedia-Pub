@@ -277,7 +277,7 @@
     var root = $('#dash'); if (!root) return;
     var DATA = {
       7:  { leads: 46, calls: 31, booked: 14, resp: '38 sec', react: 3, rev: 4200, hrs: 9, bars: [5, 7, 6, 8, 7, 5, 8], funnel: [46, 44, 22, 14, 11] },
-      30: { leads: 188, calls: 129, booked: 57, resp: '41 sec', react: 12, rev: 17100, hrs: 38, bars: [38, 44, 52, 54], funnel: [188, 181, 90, 57, 46] },
+      30: { leads: 188, calls: 129, booked: 57, resp: '39 sec', react: 12, rev: 17100, hrs: 38, bars: [38, 44, 52, 54], funnel: [188, 181, 90, 57, 46] },
       90: { leads: 562, calls: 371, booked: 166, resp: '43 sec', react: 31, rev: 49800, hrs: 112, bars: [170, 182, 210], funnel: [562, 540, 268, 166, 135] }
     };
     var LABELS = { 7: ['M', 'T', 'W', 'T', 'F', 'S', 'S'], 30: ['Wk 1', 'Wk 2', 'Wk 3', 'Wk 4'], 90: ['Month 1', 'Month 2', 'Month 3'] };
